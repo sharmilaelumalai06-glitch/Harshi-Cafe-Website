@@ -1,0 +1,134 @@
+.topim{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+    
+}
+.head{
+    position: absolute;
+    top: 110px;
+    left: 150px;
+    font-size: 50px;
+    font-family: fantasy;
+    font-style: italic;
+    font-weight: bolder;
+    color: black;
+    width: 250px;
+}
+.subhead{
+    position: absolute;
+    top: 270px;
+    left: 330px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: lighter;
+}
+.menu1{
+    position: absolute;
+    top: 800px;
+    left: 20px;
+}
+.coffee{
+    position: absolute;
+    top: 630px;
+    left: 280px;
+}
+.menu1coffee{
+    position: absolute;
+    top: 750px;
+    left: 280px;
+}
+.coffee-menu{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    align-items: center;
+   
+}
+.coffee-menu h3,.coffee-menu p{
+    margin: 0;
+}
+.menu2{
+    position: absolute;
+    top: 750px;
+    left: 530px;
+}
+.cold-beverages{
+    position: absolute;
+    top: 630px;
+    left:750px ;
+}
+.menu2coffee{
+    position: absolute;
+    top: 760px;
+    left: 790px;
+}
+.coldbeverage-menu{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    align-items: center;
+   
+}
+.coldbeverage-menu h3,.coldbeverage-menu p{
+    margin: 0;
+}
+.menu-dess{
+    position: absolute;
+    top: 1150px;
+    left: 20px;
+}
+.dessert{
+    position: absolute;
+    top: 1050px;
+    left: 300px;
+}
+.menu3dess{
+    position: absolute;
+    top: 1150px;
+    left: 300px;
+}
+.dessert-menu{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    align-items: center;
+   
+}
+.dessert-menu h3,.dessert-menu p{
+    margin: 0;
+}
+.snacks{
+    position: absolute;
+    top: 1150px;
+    left: 500px;
+}
+.snackck{
+    position: absolute;
+    top: 1050px;
+    left: 750px;
+}
+.fries{
+    position: absolute;
+    top: 1150px;
+    left: 780px;
+}
+.snacks-menu{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    align-items: center;
+   
+}
+.snacks-menu h3,.snacks-menu p{
+    margin: 0;
+}
+.copy{
+    position: absolute;
+    top: 1500px;
+    left: 380px;
+}

@@ -1,0 +1,22 @@
+.topim{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+    
+}
+.fdback{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+    background-color: rgba(255,248, 235, 0.85);
+    border-radius: 15px;
+    padding: 15px 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    height: auto;
+    width: 250px;
+}
+.fdcopy{
+    position: absolute;
+    top: 600px;
+    left: 350px;
+}

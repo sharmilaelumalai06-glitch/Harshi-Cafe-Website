@@ -1,0 +1,57 @@
+.start{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+}
+.next{
+    position: absolute;
+    top: 250px;
+    left: 50px;
+}
+.card1{
+    position: absolute;
+    top: 600px;
+    left: 20px;
+}
+.two{
+    position: absolute;
+    top: 600px;
+    left: 350px;
+}
+.three{
+    position: absolute;
+    top: 600px;
+    left: 680px;
+}
+.four{
+    position: absolute;
+    top: 870px;
+    left: 20px;
+}
+.five{
+    position: absolute;
+    top: 870px;
+    left: 350px;
+}.six{
+    position: absolute;
+    top: 870px;
+    left: 680px;
+}
+.seven{
+    position: absolute;
+    top: 1140px;
+    left: 20px;
+}.eight{
+    position: absolute;
+    top: 1140px;
+    left: 350px;
+}.nine{
+    position: absolute;
+    top: 1140px;
+    left: 680px;
+}
+.right{
+    position: absolute;
+    top: 1400px;
+    left: 350px;
+}

@@ -1,0 +1,50 @@
+.topim{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+    
+}
+
+.didi{
+    position: absolute;
+    top: 250px;
+    left: 50px;
+    
+}
+.loc{
+    position: absolute;
+    top: 600px;
+    left: 150px;
+    width: 150px;
+}
+.contact{
+    position: absolute;
+    top: 600px;
+    left: 330px;
+}
+.mail{
+    position: absolute;
+    top: 600px;
+    left: 500px;
+}
+.duration{
+    position: absolute;
+    top: 600px;
+    left: 750px;
+}
+.form{
+    position: absolute;
+    top: 750px;
+    left: 350px;
+    /* display: table-row; */
+    background-color: blanchedalmond;
+}
+.algin{
+    height: 250px;
+    width: 250px;
+}
+.done{
+    position: absolute;
+    top: 800px;
+    left: 350px;
+}

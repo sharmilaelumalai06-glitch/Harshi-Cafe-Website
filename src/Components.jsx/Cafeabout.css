@@ -1,0 +1,103 @@
+.topim{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+    
+}
+.contenthome{
+    position: absolute;
+    top: 80px;
+    left: 450px;
+    color: rgb(41, 41, 37);
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    font-style: italic;
+    width: 150px;
+}
+.story{
+    position: absolute;
+    top: 180px;
+    left: 50px;
+    color: black;
+    width: 200px;
+    text-align: left;
+}
+
+.subi{
+    position: absolute;
+    top: 600px;
+    left: 240px;
+    color: black;
+    background-color: bisque;
+    font-style: italic;
+    width: 600px;
+    height: 130px;
+}
+.sun{
+    color: black;
+    background-color: antiquewhite;
+    position: absolute;
+    top: 650px;
+    left: 250px;
+   padding: 10px;
+    
+}
+.san{
+    color: black;
+    background-color: antiquewhite;
+    position: absolute;
+    top: 650px;
+    left: 400px;
+   padding: 10px;
+
+}
+.com{
+    color: black;
+    background-color: antiquewhite;
+    position: absolute;
+    top: 650px;
+    left: 521px;
+   padding: 10px;
+
+}
+.make{
+    color: black;
+    background-color: antiquewhite;
+    position: absolute;
+    top: 650px;
+    left: 670px;
+   padding: 10px;
+
+}
+.value{
+    color: black;
+    background-color: bisque;
+     position: absolute;
+    top: 750px;
+    left: 450px;
+    text-align: left;
+    font-style: italic;
+    width: 40%;
+    height: 200px;
+}
+.imab{
+     position: absolute;
+    top: 750px;
+    left: 80px;
+}
+.last{
+    position: absolute;
+    top: 990px;
+    left: 400px;
+    text-align: center;
+    background-color: rgb(61, 1, 1);
+    color: white;
+    width: 200px;
+    font-style: italic;
+}
+.kopy{
+    position: absolute;
+    top: 1010px;
+    left: 380px;
+}

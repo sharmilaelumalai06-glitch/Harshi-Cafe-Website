@@ -1,0 +1,26 @@
+.Head h2{
+  color: rgb(41, 36, 36);
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bolder;
+  font-style: italic;
+  font-size: 35px;
+}
+.Mani{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+}
+.Mani :hover{
+  color: rgb(146, 140, 140);
+}
+.subu{
+  color: rgb(105, 101, 101);
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+}

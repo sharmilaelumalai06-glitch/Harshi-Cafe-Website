@@ -1,0 +1,103 @@
+.contain h1{
+    font-style: italic;
+    font-weight: lighter;
+}
+.contain img{
+    position: absolute;
+    top: 90px;
+    left: 10px;
+    
+}
+.contenthome{
+    position: absolute;
+    top: 110px;
+    left: 50px;
+    color: rgb(41, 41, 37);
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+    font-style: italic;
+    width: 90px;
+}
+.geet{
+    position: absolute;
+    top: 400px;
+    left: 50px;
+    color: rgb(36, 18, 5);
+    text-align: left;
+}
+.susa{
+    position: absolute;
+    top: 130px;
+    left: 80px;
+    color: black;
+    width: 200px;
+}
+.end{
+    position: absolute;
+    top: 600px;
+    left :230px;
+    background-color: rgb(235, 214, 186);
+    height: 150px;
+    width: 600px;
+
+}
+
+.why{
+    position: absolute;
+    top: 650px;
+    left: 250px;
+    width: 150px;
+    color: black;
+    background-color: burlywood;
+   padding: 10px;
+}
+.chef{
+    position: absolute;
+    top: 650px;
+    left: 410px;
+    width: 100px;
+    color: black;
+    background-color: burlywood;
+   padding: 10px;
+
+}
+.sofa{
+    position: absolute;
+    top: 650px;
+    left: 530px;
+    width: 150px;
+    color: black;
+    background-color: burlywood;
+   padding: 10px;
+
+}
+.frnd{
+    position: absolute;
+    top: 650px;
+    left: 700px;
+    width: 100px;
+    color: black;
+    background-color: burlywood;
+   padding: 10px;
+
+}
+.lastimg{
+    position: absolute;
+    top: 760px;
+    left: 350px;
+   
+}
+.last{
+    position: absolute;
+    top: 1100px;
+    left: 620px;
+    width: 100px;
+    color: black;
+}
+.gopy{
+    position: absolute;
+    top: 1050px;
+    left: 380px;
+}
+
