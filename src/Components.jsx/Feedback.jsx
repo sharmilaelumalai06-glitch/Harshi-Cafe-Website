@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import "./Cafefeedback.css";
-import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Main.jfif";
+import img from "../assets/Main.jfif";
 import { RiSendPlaneFill } from "react-icons/ri";
 import { FaRegCopyright } from "react-icons/fa6";
 

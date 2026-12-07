@@ -1,6 +1,6 @@
 import React from "react";
 import "./Cafemenu.css";
-import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Main.jfif";
+import img from "../assets/Main.jfif";
 import menu1 from "C:/Users/user/Desktop/Project React/Project/src/assets/Menu`1.jfif";
 import menu2 from "C:/Users/user/Desktop/Project React/Project/src/assets/Menu2.jfif";
 import menu3 from "C:/Users/user/Desktop/Project React/Project/src/assets/menu3.jfif";
