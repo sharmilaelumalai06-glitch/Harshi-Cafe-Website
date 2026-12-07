@@ -1,7 +1,7 @@
 import React from "react";
 import "./Cafeabout.css";
 import img from "../assets/Main.jfif";
-import about1 from 'C:/Users/user/Desktop/Project React/Project/src/assets/about1.jfif'
+import about1 from '../assets/about1.jfif'
 import { IoMdHeart } from "react-icons/io";
 import { CgCoffee } from "react-icons/cg";
 import { FaPeopleGroup } from "react-icons/fa6";
