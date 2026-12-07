@@ -1,6 +1,6 @@
 import React from "react";
 import "./Cafecontact.css";
-import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Home.jfif";
+import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Main.jfif";
 import { FaHeart } from "react-icons/fa";
 import { ImLocation } from "react-icons/im";
 import { IoCall } from "react-icons/io5";

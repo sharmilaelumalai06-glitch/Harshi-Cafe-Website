@@ -1,6 +1,6 @@
 import React from "react";
 import "./Cafetestimon.css";
-import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Home.jfif";
+import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Main.jfif";
 import profile1 from "C:/Users/user/Desktop/Project React/Project/src/assets/profile1.jfif";
 import profile2 from "C:/Users/user/Desktop/Project React/Project/src/assets/profile2.jfif";
 import profile3 from "C:/Users/user/Desktop/Project React/Project/src/assets/profile3.jfif";

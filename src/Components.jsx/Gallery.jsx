@@ -1,6 +1,6 @@
 import React from "react";
 import "./Cafegallery.css";
-import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Home.jfif";
+import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Main.jfif";
 import { FaRegHeart } from "react-icons/fa";
 import Coffee from "C:/Users/user/Desktop/Project React/Project/src/assets/Menu`1.jfif";
 import two from "C:/Users/user/Desktop/Project React/Project/src/assets/image1gall.jfif";

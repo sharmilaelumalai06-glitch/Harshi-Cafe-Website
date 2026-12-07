@@ -1,7 +1,7 @@
 import React from "react";
 import "./Cafe.css";
 import { CgHeart } from "react-icons/cg";
-import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Home.jfif";
+import img from "C:/Users/user/Desktop/Project React/Project/src/assets/Main.jfif";
 import { BiSolidCoffeeBean } from "react-icons/bi";
 import { PiChefHatLight } from "react-icons/pi";
 import { FaRegHeart } from "react-icons/fa";
